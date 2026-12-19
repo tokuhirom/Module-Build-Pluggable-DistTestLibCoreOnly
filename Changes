@@ -2,6 +2,8 @@ Revision history for Perl extension Module::Build::Pluggable::DistTestLibCoreOnl
 
 {{$NEXT}}
 
+    - Add GitHub Actions CI and remove Travis CI
+
 0.0.6 2013-03-15T09:16:35
 
     - first release to CPAN
