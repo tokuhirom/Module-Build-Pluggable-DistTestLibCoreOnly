@@ -1,3 +1,4 @@
+requires 'perl', '5.024';
 requires 'parent'                        => '0';
 requires 'lib::core::only';
 requires 'App::cpanminus';
